@@ -7,3 +7,9 @@
 Reusable AI product-photo prompt formula: 6 locked slots (product, pose,
 background, lighting, camera/lens, style), hard LOCK + negative list,
 a filled example, swap rule, and thumbnail check.
+
+## Run
+
+`python3 main.py` writes the 779-character formula to `/output/entry.txt`.
+Swap only PRODUCT+POSE between shots; lighting, background and camera stay
+locked so the whole catalog matches. Glass/metal branch included.
